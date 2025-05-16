@@ -1,0 +1,1 @@
+Osoby dorabiające do świadczeń przedemerytalnych muszą do 30 maja 2025 r. dostarczyć do ZUS zaświadczenia o osiągniętych dochodach. Opóźnienia lub przekroczenie dopuszczalnych limitów zarobków mogą skutkować zmniejszeniem lub zawieszeniem wypłacanego świadczenia. Informacja jest potrzebna, aby zakład mógł ustalić, czy świadczenie jest wypłacane w prawidłowej wysokości.
